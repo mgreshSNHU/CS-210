@@ -1,8 +1,10 @@
 # Airgead Banking Investment Calculator
+_Author: Michael Gresh <br/> Course: SNHU CS-210 Progrsamming Languages_
 
+## Overview
 This C++ console application simulates investment growth scenarios to help users better understand the long-term impact of compound interest. It was developed as part of the CS-210 course to demonstrate key software engineering principles, including input validation, algorithmic calculations, and console-based reporting. This tool allows users to enter basic financial inputs—including an initial investment, monthly deposit, annual interest rate, and investment duration—and generates two detailed reports:
-1. Growth without monthly contributions.
-2. Growth with monthly contributions and monthly compounding.
+1. Growth with monthly contributions and monthly compounding.
+2. Growth without monthly contributions.
 
 These reports enable users to compare outcomes and test "what-if" scenarios for better financial planning.
 
