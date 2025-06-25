@@ -13,7 +13,7 @@ These reports enable users to compare outcomes and test "what-if" scenarios for 
 - **Clear Program Structure:** The code is cleanly divided into header (`.h`) and implementation (`.cpp`) files, following object-oriented principles with encapsulated logic for interest calculations.
 - **User-Friendly Interface:** The input summary and formatted reports make the console interface intuitive and simple to understand for less tech-saavy users unfamiliar with financial modeling.
 - **Accurate Calculations:** The algorithm handles both non-compounding and monthly-compounding interest scenarios through mathematical formulas.
-- **Modular Design:** The system is built in a modular format, moving primary logic functions out of the `main()` function into seperate .cpp files, making the code easier to test, debug, and reuse.
+- **Modular Design:** The system is built in a modular format, moving primary calculator functions out of the `main()` function into seperate .cpp files, making the code easier to test, debug, and reuse.
 
 ---
 
